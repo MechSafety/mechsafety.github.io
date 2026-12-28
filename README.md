@@ -16,7 +16,7 @@
 ## 홈페이지 관리
 
 - 홈페이지: https://mechsafety.github.io/
-- 관리화면: https://app.pagescms.org/github/MechSafety/mechsafety.github.io/main/collection/news
+- 관리화면: https://app.pagescms.org/mechsafety/mechsafety.github.io/main/collection/news
 - 관리화면에서 `main`을 선택하면 정식 홈페이지 내용을 편집합니다.
 
 ### 글과 사진 수정
